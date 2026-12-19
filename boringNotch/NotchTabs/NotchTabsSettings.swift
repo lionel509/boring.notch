@@ -50,9 +50,9 @@ struct NotchTabsSettings: View {
             }
 
             Section {
-                TextField("http://192.168.1.73:9090", text: $prometheusURL)
+                TextField("http://192.168.3.73:9090", text: $prometheusURL)
                     .textFieldStyle(.roundedBorder)
-                TextField("http://192.168.1.73:3100", text: $lokiURL)
+                TextField("http://192.168.3.73:3100", text: $lokiURL)
                     .textFieldStyle(.roundedBorder)
             } header: {
                 Text("Homelab")
@@ -69,7 +69,7 @@ struct NotchTabsSettings: View {
             }
 
             Section {
-                TextField("http://192.168.1.75:8080", text: $qbitURL)
+                TextField("http://192.168.3.75:8080", text: $qbitURL)
                     .textFieldStyle(.roundedBorder)
                 HStack {
                     Text("Username")
